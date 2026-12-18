@@ -54,3 +54,32 @@
  .about-section{padding-bottom:75px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+
+
+/* Ajuste de composição: logotipo somente no cabeçalho */
+.site-header{display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;flex:none}
+.brand img{display:block;width:clamp(190px,22vw,260px);height:78px;object-fit:contain;object-position:left center;border-radius:0}
+.hero{display:block;max-width:1240px;min-height:unset;padding:112px 28px 104px;text-align:center}
+.hero-copy{max-width:850px;margin:0 auto}
+.hero .eyebrow{justify-content:center}
+.hero h1{font-size:clamp(48px,7vw,84px);line-height:1.06;margin:24px auto}
+.hero-lead{max-width:680px;margin:0 auto}
+.hero-actions{justify-content:center}
+.hero-note{justify-content:center;margin-top:58px}
+.hero-art,.hero-logo-frame,.hero-logo,.orbit,.art-caption{display:none!important}
+.site-footer{padding:32px 20px 38px}
+.site-footer .credit a{color:#d5b36e;text-decoration:none;transition:color .2s}
+.site-footer .credit a:hover{color:#f6d995;text-decoration:underline}
+@media(max-width:900px){
+ .site-header{height:88px}.brand img{width:190px;height:70px}
+ .hero{padding:90px 24px 82px}
+}
+@media(max-width:600px){
+ .site-header{height:76px;padding:0 15px;gap:10px}
+ .brand img{width:158px;height:62px}
+ .hero{padding:75px 20px 68px;text-align:center}
+ .hero h1{font-size:clamp(43px,11vw,58px)}
+ .hero-actions{gap:16px}
+ .hero-note{margin-top:42px}
+}
