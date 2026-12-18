@@ -11,3 +11,46 @@
 @media(max-width:850px){.hero{grid-template-columns:1fr;padding-top:65px;gap:5px}.hero-art{height:330px}.social-grid{grid-template-columns:repeat(2,1fr)}.community{margin-left:22px;margin-right:22px;padding:30px;flex-wrap:wrap}.community>div:nth-child(2){min-width:60%}}
 @media(max-width:560px){.site-header{height:70px;padding:0 16px}.brand img{width:115px;height:45px}.main-nav{display:none}.header-cta{padding:9px 12px}.hero{padding:58px 22px 45px;min-height:unset}.hero-art{height:280px}.orbit-a{width:290px;height:175px}.orbit-b{width:240px;height:290px}.hero-emblem{width:165px;height:165px}.hero-emblem strong{font-size:65px}.hero-emblem .crown{font-size:26px}.art-caption{font-size:7px;letter-spacing:2px}.hero-note{margin-top:45px}.section{padding:62px 20px}.section-heading{display:block}.section-heading>p{margin-top:8px}.social-grid{grid-template-columns:1fr}.social-card{min-height:82px}.community{margin:0 16px 45px;padding:25px 22px;gap:18px}.community-mark{width:62px;height:62px;font-size:23px}.community h2{font-size:26px}.community .button{width:100%}.values{gap:18px;align-items:flex-start;flex-direction:column;width:max-content;margin:32px auto 0}.about-section{padding-bottom:70px}}
 @media(min-width:1400px){.hero{min-height:720px}.hero-art{transform:scale(1.08)}}
+
+
+/* Refinamento visual QuantumLink — dezembro de 2026 */
+.brand img{width:clamp(205px,24vw,290px);height:90px;object-fit:contain;object-position:left center}
+.site-header{height:104px;padding-left:clamp(20px,6vw,100px);padding-right:clamp(20px,6vw,100px);gap:24px}
+.hero{min-height:700px;gap:55px;padding-top:88px;padding-bottom:82px}
+.hero-art{height:470px;background:radial-gradient(ellipse at center,#9b6a2530 0%,#21180c20 42%,transparent 72%);isolation:isolate}
+.hero-logo-frame{position:relative;z-index:1;width:min(100%,570px);min-height:245px;padding:18px;display:grid;place-items:center;border:1px solid rgba(215,169,71,.32);border-radius:8px;background:linear-gradient(145deg,rgba(28,22,13,.96),rgba(8,8,7,.96));box-shadow:0 25px 90px #0009,0 0 55px #d7a94720,inset 0 0 45px #d7a9470b}
+.hero-logo{display:block;width:100%;max-height:350px;object-fit:contain;filter:drop-shadow(0 8px 28px #0008)}
+.orbit-a{width:min(100%,520px);height:295px}.orbit-b{width:min(82%,400px);height:400px}
+.social-card{min-height:106px;padding:23px 21px}
+.social-card:hover{box-shadow:0 14px 35px #0006}
+.social-card.is-disabled{opacity:.65;cursor:default}
+.social-card.is-disabled:hover{transform:none;box-shadow:none}
+.community{padding:46px 52px;box-shadow:0 20px 60px #0004}
+.button-outline:hover{background:#d7a94715;border-color:var(--gold2)}
+.site-footer{padding-top:34px;padding-bottom:38px}
+@media(max-width:900px){
+ .site-header{height:88px}.brand img{width:205px;height:76px}
+ .hero{grid-template-columns:1fr;min-height:unset;padding-top:65px;gap:8px}
+ .hero-art{height:390px}.hero-logo-frame{width:min(100%,620px)}
+ .social-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px){
+ .site-header{height:76px;padding:0 15px;gap:10px}
+ .brand img{width:158px;height:62px}
+ .hero{padding:54px 21px 45px;gap:4px}
+ .hero h1{font-size:clamp(43px,12vw,59px);letter-spacing:-2px}
+ .hero-art{height:300px;margin-top:12px}
+ .orbit-a{width:95%;height:175px}.orbit-b{width:76%;height:260px}
+ .hero-logo-frame{width:100%;min-height:165px;padding:12px}
+ .hero-logo{max-height:225px}
+ .section{padding:67px 19px}
+ .social-grid{grid-template-columns:1fr}
+ .social-card{min-height:88px;padding:18px}
+ .community{margin:0 15px 50px;padding:27px 21px;gap:18px}
+ .community-mark{width:65px;height:65px;font-size:22px}
+ .community>div:nth-child(2){min-width:0;width:calc(100% - 85px)}
+ .community h2{font-size:26px;letter-spacing:-1px}
+ .community .button{width:100%}
+ .about-section{padding-bottom:75px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
