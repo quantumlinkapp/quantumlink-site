@@ -83,3 +83,72 @@
  .hero-actions{gap:16px}
  .hero-note{margin-top:42px}
 }
+
+
+/* QUANTUMLINK — identidade futurista / masthead principal */
+:root{--bg:#050607;--gold:#e5bd68;--gold2:#ffe6a4;--neon:#8f6bff;--ice:#9edcff}
+body{
+ background:
+  radial-gradient(ellipse at 50% -12%,rgba(169,120,42,.28),transparent 38%),
+  radial-gradient(ellipse at 12% 40%,rgba(49,89,126,.12),transparent 34%),
+  radial-gradient(ellipse at 90% 70%,rgba(111,70,177,.10),transparent 30%),
+  #050607;
+}
+body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.16;background-image:linear-gradient(rgba(224,190,120,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(224,190,120,.08) 1px,transparent 1px);background-size:64px 64px;mask-image:linear-gradient(to bottom,black,transparent 85%)}
+.site-header{
+ position:relative;top:auto;height:auto;min-height:0;padding:36px 24px 25px;
+ display:flex;flex-direction:column;justify-content:center;align-items:center;gap:20px;
+ background:linear-gradient(180deg,rgba(8,9,11,.98),rgba(8,9,11,.76));
+ border-bottom:1px solid rgba(229,189,104,.28);
+ box-shadow:0 18px 55px rgba(0,0,0,.32),inset 0 -1px rgba(255,225,163,.06);
+ backdrop-filter:blur(20px)
+}
+.site-header:before{content:"";position:absolute;left:50%;top:0;transform:translateX(-50%);width:min(520px,70vw);height:1px;background:linear-gradient(90deg,transparent,var(--gold),#fff1c2,var(--gold),transparent);box-shadow:0 0 22px #e5bd6877}
+.brand{display:flex;align-items:center;justify-content:center;width:100%;min-height:0}
+.brand img{
+ display:block;width:min( min(76vw,520px),520px);height:clamp(118px,20vw,180px);
+ object-fit:contain;object-position:center;border-radius:0;
+ filter:drop-shadow(0 0 24px rgba(229,189,104,.22)) drop-shadow(0 12px 24px rgba(0,0,0,.7));
+ transition:filter .3s,transform .3s
+}
+.brand:hover img{filter:drop-shadow(0 0 32px rgba(229,189,104,.38));transform:translateY(-2px)}
+.main-nav{display:flex;justify-content:center;align-items:center;gap:clamp(22px,5vw,58px);padding:13px 26px;border:1px solid rgba(229,189,104,.18);border-radius:999px;background:rgba(255,255,255,.025);box-shadow:inset 0 0 25px rgba(229,189,104,.025)}
+.main-nav a{font-size:11px;letter-spacing:1.6px;text-transform:uppercase;color:#c9c3b8;transition:color .2s,text-shadow .2s}
+.main-nav a:hover{color:var(--gold2);text-shadow:0 0 14px rgba(229,189,104,.55)}
+.header-cta{display:none!important}
+.hero{
+ max-width:1240px;min-height:570px;padding:118px 28px 110px;text-align:center;display:block;position:relative
+}
+.hero:before{content:"";position:absolute;left:50%;top:48px;transform:translateX(-50%);width:min(700px,88vw);height:360px;pointer-events:none;background:radial-gradient(ellipse,rgba(196,143,59,.13),rgba(89,118,173,.05) 48%,transparent 72%);filter:blur(18px);z-index:-1}
+.hero-copy{max-width:900px;margin:0 auto}
+.hero .eyebrow{display:inline-flex;align-items:center;justify-content:center;padding:10px 18px;border:1px solid rgba(229,189,104,.24);border-radius:999px;background:rgba(229,189,104,.055);box-shadow:0 0 26px rgba(229,189,104,.07);font-size:9px;letter-spacing:3.5px}
+.hero h1{font-size:clamp(52px,8vw,96px);line-height:1.02;letter-spacing:-4px;margin:28px auto 24px;text-shadow:0 8px 38px rgba(0,0,0,.45)}
+.hero h1 em{background:linear-gradient(100deg,#b98337,#ffe6a4 42%,#b7d9f3 75%,#b88aff);background-clip:text;-webkit-background-clip:text;color:transparent}
+.hero-lead{max-width:690px;margin:0 auto;color:#b9bdc5;font-size:16px;line-height:1.9}
+.hero-actions{justify-content:center;margin-top:38px}
+.button-gold{background:linear-gradient(110deg,#a97028,#f6d990 48%,#c18b3c);box-shadow:0 8px 35px rgba(194,142,55,.2),inset 0 1px rgba(255,255,255,.45)}
+.button-gold:hover{box-shadow:0 12px 45px rgba(194,142,55,.32)}
+.text-link{color:#d5c8a9}
+.hero-note{justify-content:center;margin-top:66px;color:#8b8e96}
+.note-line{background:linear-gradient(90deg,transparent,var(--gold))}
+.section{position:relative}
+.social-section{border-top:1px solid rgba(229,189,104,.18)}
+.section-heading h2,.about-section h2,.community h2{letter-spacing:-2px}
+.social-card{background:linear-gradient(135deg,rgba(24,27,32,.9),rgba(10,11,13,.94));border:1px solid rgba(229,189,104,.18);box-shadow:inset 0 1px rgba(255,255,255,.025),0 14px 40px rgba(0,0,0,.17);backdrop-filter:blur(12px)}
+.social-card:hover{border-color:rgba(229,189,104,.62);box-shadow:0 15px 45px rgba(0,0,0,.38),0 0 28px rgba(229,189,104,.08)}
+.social-icon{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.06)}
+.community{background:linear-gradient(110deg,rgba(39,29,16,.92),rgba(15,18,23,.96));border:1px solid rgba(229,189,104,.35);box-shadow:0 22px 70px rgba(0,0,0,.34),inset 0 1px rgba(255,255,255,.05)}
+.community-mark{background:radial-gradient(circle,rgba(229,189,104,.12),rgba(4,5,7,.7));border-color:rgba(229,189,104,.6);box-shadow:0 0 38px rgba(229,189,104,.16),inset 0 0 25px rgba(229,189,104,.1)}
+.about-copy{color:#b8bbc2}
+.site-footer{background:rgba(3,4,5,.7);border-top:1px solid rgba(229,189,104,.2)}
+@media(max-width:700px){
+ .site-header{padding:23px 15px 19px;gap:15px}
+ .brand img{width:min(88vw,410px);height:clamp(105px,29vw,145px)}
+ .main-nav{width:100%;gap:0;justify-content:space-around;padding:12px 8px}
+ .main-nav a{font-size:9px;letter-spacing:1px}
+ .hero{min-height:unset;padding:83px 20px 75px}
+ .hero h1{font-size:clamp(46px,12vw,65px);letter-spacing:-2.5px}
+ .hero-lead{font-size:14px}
+ .hero-note{margin-top:46px}
+}
+@media(max-width:360px){.main-nav a{font-size:8px;letter-spacing:.5px}}
