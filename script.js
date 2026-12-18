@@ -3,7 +3,7 @@ const defaults = {
   communityUrl: "",
   about: "O QuantumLink reúne em um só espaço nossos conteúdos, canais e pontos de encontro. Uma experiência direta, organizada e acessível para você chegar ao que procura sem complicação."
 };
-document.getElementById("year").textContent = new Date().getFullYear();
+
 function validHttpUrl(value){try{const u=new URL(value);return u.protocol==="https:"||u.protocol==="http:";}catch{return false;}}
 function applyContent(data){
   const content={...defaults,...(data||{}),socials:{...defaults.socials,...((data||{}).socials||{})}};
