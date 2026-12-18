@@ -4,7 +4,7 @@ const defaults={socials:{youtube:"",instagram:"",tiktok:"",twitch:"",discord:"",
 exports.handler=async(event)=>{
  try{
   if(event.httpMethod==="GET"){
-   const {data}=await githubRead(CONTENT_PATH);return response(200,data||defaults);
+   const {data}=await githubRead(CONTENT_PATH);return response(200,data||defaults,{"Access-Control-Allow-Origin":"https://quantumlinkapp.github.io","Vary":"Origin"});
   }
   if(event.httpMethod==="PUT"){
    if(!validSession(event))return response(401,{error:"Acesso não autorizado."});
